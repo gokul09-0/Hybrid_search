@@ -1,0 +1,7 @@
+# Environment & Cache
+.env
+__pycache__/
+*.pyc
+chroma_db/
+.chroma/
+.DS_Store

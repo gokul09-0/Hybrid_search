@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 3: Hybrid Search with Metadata Filtering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="navbar">
+            <div class="brand">
+                <div class="logo-icon">🔀</div>
+                <div>
+                    <h1>Lab 3: Hybrid Search Engine</h1>
+                    <p class="subtitle">Dense Vector Search + BM25 Keyword Search + ChromaDB Metadata Filtering</p>
+                </div>
+            </div>
+            <div class="status-badge">
+                <span class="pulse-dot"></span>
+                <span id="catalogCount">Catalog: Loading...</span>
+            </div>
+        </header>
+
+        <!-- Main Layout Grid: Sidebar Filters + Main Results -->
+        <div class="main-layout">
+            
+            <!-- Sidebar Metadata Filters -->
+            <aside class="sidebar-filters card">
+                <h2>Metadata Filters</h2>
+                <p class="filter-subtitle">Enforce exact metadata constraints</p>
+                
+                <div class="filter-group">
+                    <label for="categoryFilter">Category</label>
+                    <select id="categoryFilter" class="form-select">
+                        <option value="">All Categories</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="brandFilter">Brand</label>
+                    <select id="brandFilter" class="form-select">
+                        <option value="">All Brands</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Max Price ($)</label>
+                    <div class="price-range">
+                        <input type="range" id="priceRange" min="100" max="4000" step="50" value="4000">
+                        <span id="priceVal">$4,000</span>
+                    </div>
+                </div>
+
+                <div class="filter-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="stockFilter">
+                        In-Stock Only
+                    </label>
+                </div>
+
+                <!-- Alpha Hybrid Weighting Slider -->
+                <div class="filter-group alpha-group">
+                    <label>Hybrid Search Weight ($\alpha$)</label>
+                    <input type="range" id="alphaRange" min="0" max="1" step="0.1" value="0.5">
+                    <div class="alpha-labels">
+                        <span>Keyword (0.0)</span>
+                        <strong id="alphaVal">0.5 (Hybrid)</strong>
+                        <span>Vector (1.0)</span>
+                    </div>
+                </div>
+
+                <button id="resetFiltersBtn" class="btn btn-secondary btn-block">Reset Filters</button>
+            </aside>
+
+            <!-- Main Search Content -->
+            <main class="content-area">
+                <div class="card search-card">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search product catalog (e.g. noise canceling headphones, M3 MacBook Pro)..." value="noise canceling headphones">
+                        <button id="searchBtn" class="btn btn-primary">
+                            <span>Search Products</span>
+                        </button>
+                    </div>
+
+                    <!-- Preset Sample Queries -->
+                    <div class="preset-section">
+                        <span class="label">Presets:</span>
+                        <div class="preset-chips">
+                            <button class="chip" data-q="noise canceling headphones" data-cat="Audio & Headphones">Audio Headphones</button>
+                            <button class="chip" data-q="developer laptop with M3 Max" data-cat="Laptops & Computers">M3 MacBook Pro</button>
+                            <button class="chip" data-q="flagship smartphone with AI camera" data-cat="Smartphones & Accessories">AI Smartphone</button>
+                            <button class="chip" data-q="4K next gen gaming console" data-cat="Gaming & Consoles">PS5 Console</button>
+                            <button class="chip" data-q="smart robot vacuum cleaner" data-cat="Smart Home & Appliances">Roomba Vacuum</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results Header & Active Filter Badges -->
+                <div class="results-header">
+                    <h3>Search Results <span id="resultCountBadge" class="count-badge">0 found</span></h3>
+                    <div id="activeFiltersContainer" class="active-filters-row"></div>
+                </div>
+
+                <!-- Product Grid -->
+                <div id="productGrid" class="product-grid"></div>
+            </main>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

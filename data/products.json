@@ -1,0 +1,167 @@
+[
+  {
+    "id": "prod-001",
+    "name": "Apple MacBook Pro 16 (M3 Max)",
+    "category": "Laptops & Computers",
+    "brand": "Apple",
+    "price": 3499.00,
+    "rating": 4.9,
+    "in_stock": true,
+    "description": "Ultra-powerful laptop featuring 16-core CPU, 40-core GPU, Liquid Retina XDR display, and 36GB unified memory for extreme software development, video editing, and machine learning workloads.",
+    "tags": ["laptop", "apple", "macbook", "m3", "developer", "m3 max"]
+  },
+  {
+    "id": "prod-002",
+    "name": "Dell XPS 15 OLED",
+    "category": "Laptops & Computers",
+    "brand": "Dell",
+    "price": 1999.00,
+    "rating": 4.6,
+    "in_stock": true,
+    "description": "Premium Windows laptop with 3.5K OLED touchscreen, Intel Core i9 processor, NVIDIA RTX 4070 graphics, and sleek aluminum chassis for creators and professionals.",
+    "tags": ["laptop", "dell", "windows", "oled", "intel", "rtx 4070"]
+  },
+  {
+    "id": "prod-003",
+    "name": "Lenovo ThinkPad X1 Carbon Gen 11",
+    "category": "Laptops & Computers",
+    "brand": "Lenovo",
+    "price": 1649.00,
+    "rating": 4.7,
+    "in_stock": false,
+    "description": "Ultra-lightweight business laptop weighing under 2.5 lbs with carbon fiber design, legendary Ergonomic keyboard, Intel Evo vPro platform, and all-day battery life.",
+    "tags": ["laptop", "lenovo", "thinkpad", "lightweight", "business"]
+  },
+  {
+    "id": "prod-004",
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "category": "Audio & Headphones",
+    "brand": "Sony",
+    "price": 398.00,
+    "rating": 4.8,
+    "in_stock": true,
+    "description": "Industry-leading active noise canceling over-ear headphones with Integrated Processor V1, 8 microphones for crystal-clear calls, 30-hour battery life, and high-res audio support.",
+    "tags": ["audio", "headphones", "sony", "noise canceling", "bluetooth", "wh1000xm5"]
+  },
+  {
+    "id": "prod-005",
+    "name": "Bose QuietComfort Ultra",
+    "category": "Audio & Headphones",
+    "brand": "Bose",
+    "price": 429.00,
+    "rating": 4.7,
+    "in_stock": true,
+    "description": "World-class spatial audio headphones with immersive sound modes, customized noise cancellation, soft protein leather cushions, and seamless Bluetooth multipoint connectivity.",
+    "tags": ["audio", "headphones", "bose", "spatial audio", "noise canceling"]
+  },
+  {
+    "id": "prod-006",
+    "name": "Apple AirPods Pro 2 (USB-C)",
+    "category": "Audio & Headphones",
+    "brand": "Apple",
+    "price": 249.00,
+    "rating": 4.8,
+    "in_stock": true,
+    "description": "True wireless earbuds powered by H2 chip with up to 2x more Active Noise Cancellation, Adaptive Audio, Conversation Awareness, and MagSafe USB-C charging case.",
+    "tags": ["audio", "earbuds", "apple", "airpods", "wireless", "usb-c"]
+  },
+  {
+    "id": "prod-007",
+    "name": "Samsung Galaxy S24 Ultra",
+    "category": "Smartphones & Accessories",
+    "brand": "Samsung",
+    "price": 1299.00,
+    "rating": 4.8,
+    "in_stock": true,
+    "description": "Flagship smartphone featuring Galaxy AI camera capabilities, 200MP sensor with 100x Space Zoom, Snapdragon 8 Gen 3 for Galaxy, titanium frame, and built-in S Pen.",
+    "tags": ["smartphone", "samsung", "galaxy", "s24", "android", "ai", "camera"]
+  },
+  {
+    "id": "prod-008",
+    "name": "Apple iPhone 15 Pro Max",
+    "category": "Smartphones & Accessories",
+    "brand": "Apple",
+    "price": 1199.00,
+    "rating": 4.9,
+    "in_stock": false,
+    "description": "Forged in aerospace-grade titanium with A17 Pro chip, customizable Action button, 5x Telephoto optical zoom, USB 3 transfer speeds, and satellite emergency SOS.",
+    "tags": ["smartphone", "apple", "iphone", "iphone 15", "titanium", "ios"]
+  },
+  {
+    "id": "prod-009",
+    "name": "Google Pixel 8 Pro",
+    "category": "Smartphones & Accessories",
+    "brand": "Google",
+    "price": 999.00,
+    "rating": 4.6,
+    "in_stock": true,
+    "description": "Google's most powerful phone powered by Tensor G3 chip, Super Actua display, advanced AI photo editing tools like Magic Eraser and Best Take, and 7 years of OS updates.",
+    "tags": ["smartphone", "google", "pixel", "tensor", "android", "ai"]
+  },
+  {
+    "id": "prod-010",
+    "name": "Sony PlayStation 5 Console (Slim)",
+    "category": "Gaming & Consoles",
+    "brand": "Sony",
+    "price": 499.00,
+    "rating": 4.9,
+    "in_stock": true,
+    "description": "Next-gen gaming console with 1TB SSD storage, custom AMD Zen 2 CPU, RDNA 2 GPU, ultra-high speed SSD loading, 4K 120Hz gaming output, and DualSense haptic feedback controller.",
+    "tags": ["gaming", "console", "sony", "ps5", "playstation", "4k"]
+  },
+  {
+    "id": "prod-011",
+    "name": "Nintendo Switch OLED Model",
+    "category": "Gaming & Consoles",
+    "brand": "Nintendo",
+    "price": 349.00,
+    "rating": 4.8,
+    "in_stock": true,
+    "description": "Versatile hybrid gaming console featuring vibrant 7-inch OLED screen, wide adjustable stand, wired LAN port dock, and 64GB internal storage for portable gaming anywhere.",
+    "tags": ["gaming", "console", "nintendo", "switch", "oled", "handheld"]
+  },
+  {
+    "id": "prod-012",
+    "name": "ASUS ROG Ally Z1 Extreme",
+    "category": "Gaming & Consoles",
+    "brand": "ASUS",
+    "price": 699.00,
+    "rating": 4.4,
+    "in_stock": true,
+    "description": "Windows handheld PC gaming device powered by AMD Ryzen Z1 Extreme processor, 120Hz Full HD touchscreen, zero-gravity thermal cooling, and full Steam & Xbox Game Pass compatibility.",
+    "tags": ["gaming", "handheld", "asus", "rog", "windows", "steam"]
+  },
+  {
+    "id": "prod-013",
+    "name": "Philips Hue Smart LED Starter Kit",
+    "category": "Smart Home & Appliances",
+    "brand": "Philips",
+    "price": 199.00,
+    "rating": 4.7,
+    "in_stock": true,
+    "description": "Complete smart lighting kit with 4 color-changing A19 LED smart bulbs and Hue Bridge. Sync lights with music, movies, and games via Alexa, Google Assistant, or Apple HomeKit.",
+    "tags": ["smarthome", "lighting", "philips", "hue", "alexa", "led"]
+  },
+  {
+    "id": "prod-014",
+    "name": "iRobot Roomba j7+ Robot Vacuum",
+    "category": "Smart Home & Appliances",
+    "brand": "iRobot",
+    "price": 799.00,
+    "rating": 4.5,
+    "in_stock": true,
+    "description": "Smart robot vacuum with Clean Base Automatic Dirt Disposal, PrecisionVision navigation to avoid pet waste and cords, 10x power-lifting suction, and smart mapping technology.",
+    "tags": ["smarthome", "vacuum", "irobot", "roomba", "cleaning", "robot"]
+  },
+  {
+    "id": "prod-015",
+    "name": "Ecobee Smart Thermostat Premium",
+    "category": "Smart Home & Appliances",
+    "brand": "Ecobee",
+    "price": 249.00,
+    "rating": 4.8,
+    "in_stock": true,
+    "description": "Energy-saving smart thermostat with zinc housing, built-in air quality monitor, SmartSensor remote room temperature control, and integrated Siri or Alexa voice control.",
+    "tags": ["smarthome", "thermostat", "ecobee", "energy", "alexa", "siri"]
+  }
+]
